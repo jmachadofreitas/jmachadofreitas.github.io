@@ -16,13 +16,13 @@ style = "github-dark"
 
 
 [languages.en]
-languageName = "🇬🇧"
+label = "🇬🇧"
 locale = "en"
 weight = 1
 
 
 [languages.de]
-languageName = "🇩🇪"
+label = "🇩🇪"
 locale = "de-DE"
 weight = 2
 
