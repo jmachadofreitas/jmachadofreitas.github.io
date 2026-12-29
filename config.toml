@@ -11,6 +11,10 @@ pagerSize = 20
 # Enable Disqus comments
 # disqusShortname = "jmachadofreitas"
 
+# Lets Markdown images render as <figure> without a <p> around them
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+
 [markup.highlight]
 style = "github-dark"
 
@@ -25,6 +29,12 @@ weight = 1
 label = "🇩🇪"
 locale = "de-DE"
 weight = 2
+
+# [languages.pt]
+# label = "🇵🇹"
+# languageCode = "pt"
+# weight = 3
+
 
 [params]
   author = "João Machado de Freitas"
@@ -49,9 +59,9 @@ weight = 2
   colorScheme = "auto"  # auto, light, dark
   hidecolorschemetoggle = false
 
-  # customCSS = ["css/custom.css"]
+  customCSS = ["css/custom.css"]
   # customSCSS = ["scss/custom.scss"]
-  # customJS = ["js/custom.js"]
+  customJS = ["js/cards.js"]
   # customRemoteJS = []
 
 [taxonomies]

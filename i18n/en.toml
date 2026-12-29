@@ -1,0 +1,8 @@
+[carousel_images]
+other = "Project images"
+
+[carousel_previous]
+other = "Previous image"
+
+[carousel_next]
+other = "Next image"

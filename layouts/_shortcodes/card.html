@@ -1,0 +1,19 @@
+{{- /* Project card. Params: title, meta (optional), summary.
+Inner Markdown has parts separated by a "---" line: cover images, text, images shown when opened (optional). */ -}}
+{{- $parts := split .Inner "\n---\n" -}}
+{{- if not (in (slice 2 3) (len $parts)) }}{{ errorf "card %q needs two or three parts separated by ---: %s" (.Get "title") .Position }}{{ end -}}
+{{- $block := dict "display" "block" -}}
+<div class="card">
+  {{ partial "carousel.html" (dict "class" "cover" "figures" (.Page.RenderString $block (index $parts 0))) }}
+  <details>
+    <summary>
+      <span class="card-title">{{ .Get "title" }}</span>
+      {{ with .Get "meta" }}<span class="card-meta">{{ . }}</span>{{ end }}
+      <span class="card-summary">{{ .Get "summary" }}</span>
+    </summary>
+    <div class="card-body">
+      {{ .Page.RenderString $block (index $parts 1) }}
+      {{ if eq (len $parts) 3 }}{{ partial "carousel.html" (dict "class" "work" "figures" (.Page.RenderString $block (index $parts 2))) }}{{ end }}
+    </div>
+  </details>
+</div>

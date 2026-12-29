@@ -1,0 +1,10 @@
+{{- /* Params: class, figures (rendered <figure> elements). Arrows only appear for two or more figures. */ -}}
+{{- $n := strings.Count "<figure" .figures -}}
+<div class="carousel {{ .class }}">
+  <div class="slides"{{ if gt $n 1 }} tabindex="0" role="group" aria-label="{{ i18n "carousel_images" }}"{{ end }}>{{ .figures }}</div>
+  {{ if gt $n 1 }}<div class="carousel-nav">
+    <button type="button" aria-label="{{ i18n "carousel_previous" }}">‹</button>
+    <span aria-live="polite">1 / {{ $n }}</span>
+    <button type="button" aria-label="{{ i18n "carousel_next" }}">›</button>
+  </div>{{ end }}
+</div>
