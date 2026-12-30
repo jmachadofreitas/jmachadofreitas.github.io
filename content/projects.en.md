@@ -13,7 +13,7 @@ description = "Software and research projects by João Machado de Freitas."
 ![A steel ladle cut in half: molten steel, the lining around it, and a dashed line where the lining was before it wore down](/images/projects/wear-cover.svg)
 {{< /card >}}
 
-{{< card title="Shelf Layouts for Grocery Retail" meta="dunnhumby, Tesco · 2017–2018" summary="Data-driven optimisation of shelf layout and space allocation, based on basket affinity and unit sales. Within a joint Lisbon–London team, advanced the solution from prototype to production readiness and aligned its recommendations with physical shelf constraints." >}}
+{{< card title="Shelf Layouts for Grocery Retail" meta="At Hitachi Consulting for dunnhumby (Tesco) · 2017–2018" summary="Data-driven optimisation of shelf layout and space allocation, based on basket affinity and unit sales. Within a joint Lisbon–London team, advanced the solution from prototype to production readiness and aligned its recommendations with physical shelf constraints." >}}
 ![A shelf with bottles, jars and boxes, each product group in its own colour](/images/projects/shelf-cover.svg)
 {{< /card >}}
 

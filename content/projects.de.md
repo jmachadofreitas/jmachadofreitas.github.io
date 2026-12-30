@@ -13,7 +13,7 @@ description = "Software- und Forschungsprojekte von João Machado de Freitas."
 ![Eine Stahlpfanne im Schnitt: flüssiger Stahl, die Auskleidung ringsum und eine gestrichelte Linie, wo die Auskleidung vor dem Verschleiß war](/images/projects/wear-cover.svg)
 {{< /card >}}
 
-{{< card title="Regalplanung für den Lebensmittelhandel" meta="dunnhumby, Tesco · 2017–2018" summary="Datengestützte Optimierung von Regallayouts und Flächenzuteilung auf Basis von Warenkorbaffinitäten und Absatzmengen. Weiterentwicklung der Lösung vom Prototyp zur Produktionsreife in einem gemeinsamen Team in Lissabon und London sowie Abstimmung der Empfehlungen auf die physischen Gegebenheiten am Regal." >}}
+{{< card title="Regalplanung für den Lebensmittelhandel" meta="Bei Hitachi Consulting für dunnhumby (Tesco) · 2017–2018" summary="Datengestützte Optimierung von Regallayouts und Flächenzuteilung auf Basis von Warenkorbaffinitäten und Absatzmengen. Weiterentwicklung der Lösung vom Prototyp zur Produktionsreife in einem gemeinsamen Team in Lissabon und London sowie Abstimmung der Empfehlungen auf die physischen Gegebenheiten am Regal." >}}
 ![Ein Regal mit Flaschen, Gläsern und Schachteln, jede Produktgruppe in einer eigenen Farbe](/images/projects/shelf-cover.svg)
 {{< /card >}}
 
