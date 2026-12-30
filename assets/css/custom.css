@@ -21,12 +21,18 @@
   box-shadow: 0 0.4rem 1.6rem rgb(0 0 0 / 0.15);
 }
 
-/* Opened side by side, the shorter card fills the row */
-.card:has(details[open]) {
+/* An odd number of cards: the first one takes the full width */
+.card:first-child:nth-last-child(odd) {
+  grid-column: 1 / -1;
+}
+
+/* Side by side, the shorter card fills the row if it is open or cannot be opened */
+.card:has(details[open]),
+.card:not(:has(details)) {
   align-self: stretch;
 }
 
-.card summary {
+.card-heading {
   position: relative;
   display: block;
   padding: 1.4rem 1.6rem 1.6rem;
@@ -43,18 +49,18 @@
   outline-offset: -3px;
 }
 
-.card summary span {
+.card-heading span {
   display: block;
 }
 
-.card summary .card-title {
+.card-heading .card-title {
   padding-right: 2.4rem;
   font-size: 1.9rem;
   line-height: 2.4rem; /* same as the summary, so a two-line title with a one-line summary keeps the height */
   font-weight: 600;
 }
 
-.card-title::after {
+summary .card-title::after {
   content: "+";
   position: absolute;
   right: 1.6rem;
@@ -70,7 +76,7 @@
   opacity: 0.75;
 }
 
-.card summary .card-summary {
+.card-heading .card-summary {
   margin-top: 0.8rem;
 }
 
@@ -147,7 +153,34 @@
 .cover figure img,
 .cover figure video {
   object-fit: cover;
+}
+
+.card:has(details) .cover figure {
   cursor: pointer;
+}
+
+.cover figure {
+  position: relative;
+}
+
+/* Photo credit */
+.cover figcaption {
+  position: absolute;
+  right: 0.8rem;
+  bottom: 0.8rem;
+  margin: 0;
+  padding: 0 0.6rem;
+  border-radius: 0.4rem;
+  background: rgb(0 0 0 / 0.6);
+  color: #fff;
+  font-size: 1.1rem;
+  opacity: 1;
+}
+
+.cover figcaption a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
 }
 
 .cover .carousel-nav {
@@ -173,7 +206,7 @@
 }
 
 .cover .carousel-nav span {
-  right: 0.8rem;
+  left: 0.8rem;
   bottom: 0.8rem;
   padding: 0 0.8rem;
   border-radius: 1rem;

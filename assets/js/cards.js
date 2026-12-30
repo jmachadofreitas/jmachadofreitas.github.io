@@ -19,7 +19,7 @@ document.querySelectorAll('.carousel').forEach((carousel) => {
 });
 
 // Clicking a cover image opens the card, like clicking its text
-document.querySelectorAll('.card .cover .slides').forEach((cover) => {
+document.querySelectorAll('.card:has(details) .cover .slides').forEach((cover) => {
   cover.addEventListener('click', () => {
     const details = cover.closest('.card').querySelector('details');
     details.open = !details.open;

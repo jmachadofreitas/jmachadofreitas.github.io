@@ -1,7 +1,7 @@
-{{- /* ![alt](/path "caption"). An .mp4 becomes a video, with the .webp of the same name as its poster. */ -}}
+{{- /* ![alt](/path "caption"). The caption may contain HTML links. An .mp4 becomes a video, with the .webp of the same name as its poster. */ -}}
 {{- $src := relURL (strings.TrimPrefix "/" .Destination) -}}
 <figure>
   {{ if strings.HasSuffix $src ".mp4" }}<video src="{{ $src }}" poster="{{ replace $src ".mp4" ".webp" }}" aria-label="{{ .PlainText }}" controls loop muted playsinline preload="none"></video>
   {{ else }}<img src="{{ $src }}" alt="{{ .PlainText }}" loading="lazy">{{ end }}
-  {{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}
+  {{ with .Title }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
 </figure>
