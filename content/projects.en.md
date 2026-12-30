@@ -107,7 +107,7 @@ Kaplan-Meier curves, Cox regression and recurrent event models.
 
 {{< /cards >}}
 
-## Open Source
+## Side Projects
 
 ### Dorc
 

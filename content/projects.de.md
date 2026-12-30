@@ -107,7 +107,7 @@ Kaplan-Meier-Kurven, Cox-Regression und Modelle für wiederkehrende Ereignisse.
 
 {{< /cards >}}
 
-## Open Source
+## Nebenprojekte
 
 ### Dorc
 
