@@ -5,23 +5,23 @@ description = "Software and research projects by João Machado de Freitas."
 
 ## Selected Work
 
-### Wear Prediction for Steel Production
+{{< cards >}}
 
-*TU Graz with RHI Magnesita · 2024–2025*
+{{< card title="Wear Prediction for Steel Production" meta="TU Graz with RHI Magnesita · 2024–2025" summary="Compared multiple learning paradigms for wear monitoring of refractory linings in steel production, using scarce and heterogeneous plant data." >}}
+![A steel ladle seen from above, with its lining glowing orange inside](/images/projects/wear-photo.webp "Photo: <a href='https://commons.wikimedia.org/wiki/File:HKM116399.jpg'>Rainer Halama</a>, <a href='https://creativecommons.org/licenses/by-sa/3.0'>CC BY-SA 3.0</a>, cropped")
 
-Compared multiple learning paradigms for wear monitoring of refractory linings in steel production, using scarce and heterogeneous plant data.
+![A steel ladle cut in half: molten steel, the lining around it, and a dashed line where the lining was before it wore down](/images/projects/wear-cover.svg)
+{{< /card >}}
 
-### Shelf Layouts for Grocery Retail
+{{< card title="Shelf Layouts for Grocery Retail" meta="dunnhumby, Tesco · 2017–2018" summary="Data-driven optimisation of shelf layout and space allocation, based on basket affinity and unit sales. Within a joint Lisbon–London team, advanced the solution from prototype to production readiness and aligned its recommendations with physical shelf constraints." >}}
+![A shelf with bottles, jars and boxes, each product group in its own colour](/images/projects/shelf-cover.svg)
+{{< /card >}}
 
-*dunnhumby, Tesco · 2017–2018*
+{{< card title="Inventory Analytics for Fashion Retail" meta="Know-Center · 2016–2017" summary="Inventory performance diagnostics for fashion retail, based on millions of RFID-tracked item movements. Defined the outlier criteria with the client, benchmarked articles across comparable stores, and translated the findings into replenishment and reorder recommendations." >}}
+![A rail of T-shirts, each with an RFID label, one of them in orange](/images/projects/inventory-cover.svg)
+{{< /card >}}
 
-Data-driven optimisation of shelf layout and space allocation, based on basket affinity and unit sales. Within a joint Lisbon–London team, advanced the solution from prototype to production readiness and aligned its recommendations with physical shelf constraints.
-
-### Inventory Analytics for Fashion Retail
-
-*Know-Center · 2016–2017*
-
-Inventory performance diagnostics for fashion retail, based on millions of RFID-tracked item movements. Defined the outlier criteria with the client, benchmarked articles across comparable stores, and translated the findings into replenishment and reorder recommendations.
+{{< /cards >}}
 
 ## 2015–2019
 

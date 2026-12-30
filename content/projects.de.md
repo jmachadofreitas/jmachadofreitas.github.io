@@ -5,23 +5,23 @@ description = "Software- und Forschungsprojekte von João Machado de Freitas."
 
 ## Ausgewählte Projekte
 
-### Verschleißprognose für die Stahlproduktion
+{{< cards >}}
 
-*TU Graz mit RHI Magnesita · 2024–2025*
+{{< card title="Verschleißprognose für die Stahlproduktion" meta="TU Graz mit RHI Magnesita · 2024–2025" summary="Vergleich mehrerer Lernparadigmen zur Verschleißüberwachung feuerfester Auskleidungen in der Stahlproduktion auf Basis begrenzter und heterogener Betriebsdaten." >}}
+![Eine Stahlpfanne von oben, deren Auskleidung innen orange glüht](/images/projects/wear-photo.webp "Foto: <a href='https://commons.wikimedia.org/wiki/File:HKM116399.jpg'>Rainer Halama</a>, <a href='https://creativecommons.org/licenses/by-sa/3.0/deed.de'>CC BY-SA 3.0</a>, zugeschnitten")
 
-Vergleich mehrerer Lernparadigmen zur Verschleißüberwachung feuerfester Auskleidungen in der Stahlproduktion auf Basis begrenzter und heterogener Betriebsdaten.
+![Eine Stahlpfanne im Schnitt: flüssiger Stahl, die Auskleidung ringsum und eine gestrichelte Linie, wo die Auskleidung vor dem Verschleiß war](/images/projects/wear-cover.svg)
+{{< /card >}}
 
-### Regalplanung für den Lebensmittelhandel
+{{< card title="Regalplanung für den Lebensmittelhandel" meta="dunnhumby, Tesco · 2017–2018" summary="Datengestützte Optimierung von Regallayouts und Flächenzuteilung auf Basis von Warenkorbaffinitäten und Absatzmengen. Weiterentwicklung der Lösung vom Prototyp zur Produktionsreife in einem gemeinsamen Team in Lissabon und London sowie Abstimmung der Empfehlungen auf die physischen Gegebenheiten am Regal." >}}
+![Ein Regal mit Flaschen, Gläsern und Schachteln, jede Produktgruppe in einer eigenen Farbe](/images/projects/shelf-cover.svg)
+{{< /card >}}
 
-*dunnhumby, Tesco · 2017–2018*
+{{< card title="Bestandsanalyse für den Modehandel" meta="Know-Center · 2016–2017" summary="Analyse der Bestandsperformance im Modehandel auf Basis von Millionen per RFID erfasster Artikelbewegungen. Definition der Ausreißerkriterien gemeinsam mit dem Kunden, Vergleich der Artikel über ähnliche Filialen hinweg und Ableitung von Empfehlungen für Warennachschub und Nachbestellung." >}}
+![Eine Kleiderstange mit T-Shirts, jedes mit RFID-Etikett, eines davon in Orange](/images/projects/inventory-cover.svg)
+{{< /card >}}
 
-Datengestützte Optimierung von Regallayouts und Flächenzuteilung auf Basis von Warenkorbaffinitäten und Absatzmengen. Weiterentwicklung der Lösung vom Prototyp zur Produktionsreife in einem gemeinsamen Team in Lissabon und London sowie Abstimmung der Empfehlungen auf die physischen Gegebenheiten am Regal.
-
-### Bestandsanalyse für den Modehandel
-
-*Know-Center · 2016–2017*
-
-Analyse der Bestandsperformance im Modehandel auf Basis von Millionen per RFID erfasster Artikelbewegungen. Definition der Ausreißerkriterien gemeinsam mit dem Kunden, Vergleich der Artikel über ähnliche Filialen hinweg und Ableitung von Empfehlungen für Warennachschub und Nachbestellung.
+{{< /cards >}}
 
 ## 2015–2019
 
