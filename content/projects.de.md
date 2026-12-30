@@ -3,14 +3,25 @@ title = "Projekte"
 description = "Software- und Forschungsprojekte von João Machado de Freitas."
 +++
 
-## Dorc
+## Ausgewählte Projekte
 
-[`dorc`](https://github.com/jmachadofreitas/dorc) ist ein Tool zur **Orchestrierung von Dotfiles**, bei dem Python im Mittelpunkt steht.
+### Verschleißprognose für die Stahlproduktion
 
-## Marquee.nvim
+*TU Graz mit RHI Magnesita · 2024–2025*
 
-[`marquee.nvim`](https://github.com/jmachadofreitas/marquee.nvim) ist ein Plugin zur **Verwaltung von Neovim-Marks** mit Symbolen in der Zeichenspalte, Filterfunktionen sowie Integration von `Telescope` und `which-key`.
+Vergleich mehrerer Lernparadigmen zur Verschleißüberwachung feuerfester Auskleidungen in der Stahlproduktion auf Basis begrenzter und heterogener Betriebsdaten.
 
+### Regalplanung für den Lebensmittelhandel
+
+*dunnhumby, Tesco · 2017–2018*
+
+Datengestützte Optimierung von Regallayouts und Flächenzuteilung auf Basis von Warenkorbaffinitäten und Absatzmengen. Weiterentwicklung der Lösung vom Prototyp zur Produktionsreife in einem gemeinsamen Team in Lissabon und London sowie Abstimmung der Empfehlungen auf die physischen Gegebenheiten am Regal.
+
+### Bestandsanalyse für den Modehandel
+
+*Know-Center · 2016–2017*
+
+Analyse der Bestandsperformance im Modehandel auf Basis von Millionen per RFID erfasster Artikelbewegungen. Definition der Ausreißerkriterien gemeinsam mit dem Kunden, Vergleich der Artikel über ähnliche Filialen hinweg und Ableitung von Empfehlungen für Warennachschub und Nachbestellung.
 
 ## 2015–2019
 
@@ -95,3 +106,13 @@ Kaplan-Meier-Kurven, Cox-Regression und Modelle für wiederkehrende Ereignisse.
 {{< /card >}}
 
 {{< /cards >}}
+
+## Open Source
+
+### Dorc
+
+[`dorc`](https://github.com/jmachadofreitas/dorc) ist ein Tool zur **Orchestrierung von Dotfiles**, bei dem Python im Mittelpunkt steht.
+
+### Marquee.nvim
+
+[`marquee.nvim`](https://github.com/jmachadofreitas/marquee.nvim) ist ein Plugin zur **Verwaltung von Neovim-Marks** mit Symbolen in der Zeichenspalte, Filterfunktionen sowie Integration von `Telescope` und `which-key`.

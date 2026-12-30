@@ -3,14 +3,25 @@ title = "Projects"
 description = "Software and research projects by João Machado de Freitas."
 +++
 
-## Dorc
+## Selected Work
 
-[`dorc`](https://github.com/jmachadofreitas/dorc) a Python-first **Dotfile ORChestration**.
+### Wear Prediction for Steel Production
 
-## Marquee.nvim
+*TU Graz with RHI Magnesita · 2024–2025*
 
-[`marquee.nvim`](https://github.com/jmachadofreitas/marquee.nvim) is a **neovim marks manager** with signs, filtering, `Telescope`, and `which-key` integration
+Compared multiple learning paradigms for wear monitoring of refractory linings in steel production, using scarce and heterogeneous plant data.
 
+### Shelf Layouts for Grocery Retail
+
+*dunnhumby, Tesco · 2017–2018*
+
+Data-driven optimisation of shelf layout and space allocation, based on basket affinity and unit sales. Within a joint Lisbon–London team, advanced the solution from prototype to production readiness and aligned its recommendations with physical shelf constraints.
+
+### Inventory Analytics for Fashion Retail
+
+*Know-Center · 2016–2017*
+
+Inventory performance diagnostics for fashion retail, based on millions of RFID-tracked item movements. Defined the outlier criteria with the client, benchmarked articles across comparable stores, and translated the findings into replenishment and reorder recommendations.
 
 ## 2015–2019
 
@@ -95,3 +106,13 @@ Kaplan-Meier curves, Cox regression and recurrent event models.
 {{< /card >}}
 
 {{< /cards >}}
+
+## Open Source
+
+### Dorc
+
+[`dorc`](https://github.com/jmachadofreitas/dorc) a Python-first **Dotfile ORChestration**.
+
+### Marquee.nvim
+
+[`marquee.nvim`](https://github.com/jmachadofreitas/marquee.nvim) is a **neovim marks manager** with signs, filtering, `Telescope`, and `which-key` integration
