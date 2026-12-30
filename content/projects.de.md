@@ -55,7 +55,7 @@ Titelbild: die Originalaufnahme, die Milchgänge und automatisch gruppierte ähn
 {{< /card >}}
 
 {{< card title="Bewegungstracking bei Mäusen" meta="Champalimaud Foundation · 2015–2016" summary="Eine laufende Maus im Video verfolgen und finden, wo das Tracking versagt hat." >}}
-![Seiten- und Unteransicht einer laufenden Maus, mit einer Kette roter Punkte entlang des Schwanzes und einem farbigen Punkt auf jeder Pfote](/images/projects/tail-cover.webp)
+![Seiten- und Unteransicht einer laufenden Maus, mit einer Kette roter Punkte entlang des Schwanzes und einem farbigen Punkt auf jeder Pfote](/images/projects/tail-cover.mp4)
 
 ![Schwingendes Signal mit regelmäßigen Abschnitten in Blau und unregelmäßigen in Rot](/images/projects/failure-cover.webp)
 

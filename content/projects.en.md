@@ -55,7 +55,7 @@ Cover: the original scan, the ducts, and similar areas grouped automatically.
 {{< /card >}}
 
 {{< card title="Mouse Locomotion Tracking" meta="Champalimaud Foundation · 2015–2016" summary="Tracking a walking mouse in video, then finding where the tracking failed." >}}
-![Side and bottom views of a walking mouse, with a chain of red points along its tail and a coloured point on each paw](/images/projects/tail-cover.webp)
+![Side and bottom views of a walking mouse, with a chain of red points along its tail and a coloured point on each paw](/images/projects/tail-cover.mp4)
 
 ![Oscillating signal with regular stretches in blue and irregular stretches in red](/images/projects/failure-cover.webp)
 

@@ -25,3 +25,9 @@ document.querySelectorAll('.card .cover .slides').forEach((cover) => {
     details.open = !details.open;
   });
 });
+
+// A video on a cover plays by itself, unless the visitor prefers reduced motion
+document.querySelectorAll('.cover video').forEach((video) => {
+  video.controls = false;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) video.play();
+});

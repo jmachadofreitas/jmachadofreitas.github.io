@@ -144,7 +144,8 @@
   cursor: default;
 }
 
-.cover figure img {
+.cover figure img,
+.cover figure video {
   object-fit: cover;
   cursor: pointer;
 }
